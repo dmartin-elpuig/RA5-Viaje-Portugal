@@ -59,8 +59,8 @@ Puertos seguros: IMAP 993 (SSL) y POP3 995 (SSL).
 
 Mensaje: **"Estoy de Vacaciones"**  Solo se envía a usuarios de elpuig.xeill.net.
 
-![Respuesta automática](Respuesta%20automatica%20Vacaciones.png)
 ![Configuración de la respuesta automática](Configuraci%C3%B3n%20respuesta%20automatica%20vacaciones.png)
+![Respuesta automática](Respuesta%20automatica%20Vacaciones.png)
 
 ---
 
