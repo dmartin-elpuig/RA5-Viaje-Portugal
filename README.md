@@ -1,6 +1,12 @@
-# P5.1 · El viaje con Google — Portugal 
+lamar a casa" | Sale cada día del 22 al 28 y **no** sale el 29 | Correcto: sale a las 21:00 del 22 al 28 y el 29 ya no aparece |
+  | 5 | Recordatorio del vuelo de ida | Tiene una notificación 1 hora antes, otra 1 día antes y un correo 2 horas antes | Correcto |
 
-**Alumno:** Daniel Martin Marrupe 
+* vmartinez@elpuig.xeill.net
+
+**Módulo:** 0228 Aplicaciones Web RA5
+# P5.1 · El viaje con Google — Portugal
+
+**Alumno:** Daniel Martin Marrupe
 
 **Cuenta:** dmartin@elpuig.xeill.net
 
@@ -42,11 +48,125 @@ Puertos seguros: IMAP 993 (SSL) y POP3 995 (SSL).
 ### 4. Cinco filtros
 
 | # | Criterio | Acción |
+
+El README la usa en el apartado "5. Respuesta automática de vacaciones" (línea 62).
+
+Pero no es la pantalla de configuración. Es la bandeja de entrada de Gmail (18/11/2026, 16:29) con la barra amarilla de arriba: "Vacaciones · Finalizar ahora · Configuración de respuestas automáticas". Esa barra demuestra que la respuesta automática está activada. En la captura no se ven el asunto "Estoy de Vacaciones", las fechas ni la casilla de "solo a usuarios de elpuig.xeill.net". Esos datos solo aparecen escritos en el README.
+
+Hay otra captura relacionada, vmartinez respuesta automatica.jpg, en la misma carpeta. Es la del correo que le llegó a vmartinez.
+
+¿Quieres que te diga paso a paso cómo hacer una captura nueva de la pantalla de configuración (Ajustes → Ver todos los ajustes → General → Respuesta automática) para añadirla al trabajo?
+
+Sautéed for 10s · done 14:29
+
+❯ ya he hecho la captura incluyela en el siguiente readme que te voy a escribir no me cambies nada solamente incluyelo en el apartado correcto y no lo hagas para que yo coja el archivo readme y lo incluya en el github solamente escribe todo el codigo de readme como te lo mando yo ahora con la captura:
+  # P5.1 · El viaje con Google — Portugal
+
+  **Alumno:** Daniel Martin Marrupe
+
+  **Cuenta:** dmartin@elpuig.xeill.net
+
+  **Compañero de pruebas:** vmartinez@elpuig.xeill.net
+
+  **Módulo:** 0228 Aplicaciones Web RA5
+
+  **[Carpeta del proyecto](https://drive.google.com/drive/folders/1k93L7iVusqR1FFJSyKd43hvzHzU6Qxd-?usp=sharing)**
+
+  **[Calendario](https://calendar.google.com/calendar/u/0?cid=Y19lNmJlYjU3YTQ1YTY3OTZlMTM3MGU3OTIzOWUxYjQ0MWJmOTU5YjQ3ZTFhNmFlMDBiMWUxNDI5NzllMTA4MTBmQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20)**
+
+
+  ---
+
+  ## Fase 1: El correo
+
+  ### 1. Seis herramientas de Google
+
+  | Herramienta | Propósito | Público (target) |place. |
+  | **Google Sheets** | Hojas de cálculo en línea con fórmulas, gráficos y edición en tiempo real entre varias personas. | Estudiantes, empresas y quien necesite hacer cálculos o presupuestos. |
+  | **Google Drive** | Guardar archivos en la nube y compartirlos con permisos (ver, comentar o editar). | Particulares, centros educativos y empresas. |
+  | **Google Meet** | Hacer videollamadas y reuniones en línea, compartiendo la pantalla. | Equipos de trabajo, profesores y alumnos. |
+
+  ### 2. Diferencia entre IMAP y POP3
+
+  **IMAP** deja los correos en el servidor y los sincroniza: si lees, borras o mueves un correo en el móvil, el cambio también se ve en el ordenador y en la web.
+  **POP3** descarga los correos a un solo dispositivo y normalmente los borra del servidor, así que no se sincronizan entre dispositivos.
+  IMAP va mejor si usas varios dispositivos. POP3 sirve si solo usas uno o quieres tener los correos guardados en local.
+  Puertos seguros: IMAP 993 (SSL) y POP3 995 (SSL).
+
+  ### 3. Etiqueta "institut" (verde)
+
+  ![Etiqueta institut](Etiqueta%20institut%20Gmail
+  ──── (272 lines hidden) ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  n con las actividades | Correcto |
+  | 4 | Evento repetido "Llamar a casa" | Sale cada día del 22 al 28 y **no** sale el 29 | Correcto: sale a las 21:00 del 22 al 28 y el 29 ya no aparece |
+  | 5 | Recordatorio del vuelo de ida | Tiene una notificación 1 hora antes, otra 1 día antes y un correo 2 horas antes | Correcto |
+  | 6 | Invitar a vmartinez al evento del Día 6 | Le llega la invitación y yo veo "1 en espera" | Correcto |
+  | 7 | vmartinez responde "Sí" a la invitación | En el evento sale como "Asistirá" y me llega un correo con su respuesta | Correcto: sale "1 sí" con un ✓ verde |
+  | 8 | Lista de tareas "Reservas viaje Portugal" | Tiene 8 tareas con fecha límite | Correcto |s del 22 al 28 en su calendario |
+  | 12 | Permisos de la hoja del presupuesto | Solo rusben como Comentador; acceso general Restringido | Correcto |
+  | 13 | Abrir el enlace de la hoja en incógnito, sin cuenta | No se ve la hoja: pide iniciar sesión o sale "Necesitas acceso" | Correcto: redirige a la pantalla de inicio de sesión de Google y no se ve ningún dato |
+  | 14 | Cambiar un precio para que el total pase de 1.500 € | La celda IF cambia a "T'has passat" | Correcto: con la comida a 200 € el total sube a 1.920 € y sale "T'has passat". Después he vuelto a dejar 40 € |
+  | 15 | Abrir el enlace del mapa en una ventana de incógnito | Se ve la ruta sin poder editarla | Correcto: en incógnito y sin iniciar sesión se ven las dos capas y no hay herramientas de edición |
+  | 16 | La ruta dura 7 días y vuelve al punto de salida | Barcelona → … → Barcelona | Correcto |
+  | 17 | Verificación en dos pasos | Comprobar su estado | Comprobado: desactivada (justificado en el apartado anterior) |
+
+
+  ## Para subir nota: itinerario en HTML (GitHub Pages)
+
+  He creado una página web con el itinerario del viaje, publicada con GitHub Pages. **Haz clic en la imagen para abrirla:**
+
+  ### 🌐 [Abrir la página del viaje a Portugal](https://dmartin-elpuig.github.io/RA5-Viaje-Portugal/viaje.html)
+
+  [![Página web del viaje a Portugal](img/vista-previa.png)](https://dmartin-elpuig.github.io/RA5-Viaje-Portugal/viaje.html)
+
+  Read 1 file, ran 1 shell command
+
+He encontrado la captura en C:\Users\Daniel\Desktop\RA5 Viaje Portugal\Configuración respuesta automatica vacaciones.png. La he mirado y es la pantalla correcta: respuesta automática activada, mensaje "Estoy de Vacaciones" y la casilla "Enviar respuesta solo a las personas de Institut Puig Castellar" marcada.
+
+La he puesto en el apartado Fase 1 → 5. Respuesta automática de vacaciones, justo debajo de la captura que ya estaba. Lo demás no lo he cambiado.
+
+# P5.1 · El viaje con Google — Portugal
+
+**Alumno:** Daniel Martin Marrupe
+
+**Cuenta:** dmartin@elpuig.xeill.net
+
+**Compañero de pruebas:** vmartinez@elpuig.xeill.net
+
+**Módulo:** 0228 Aplicaciones Web RA5
+
+**[Carpeta del proyecto](https://drive.google.com/drive/folders/1k93L7iVusqR1FFJSyKd43hvzHzU6Qxd-?usp=sharing)**
+
+**[Calendario](https://calendar.google.com/calendar/u/0?cid=Y19lNmJlYjU3YTQ1YTY3OTZlMTM3MGU3OTIzOWUxYjQ0MWJmOTU5YjQ3ZTFhNmFlMDBiMWUxNDI5NzllMTA4MTBmQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20)**
+
+
+---
+
+## Fase 1: El correo
+
+### 1. Seis herramientas de Google
+
+| Herramienta | Propósito | Público (target) |
 |---|---|---|
-| 1 | Contiene `puig` | Aplicar la etiqueta **institut** |
-| 2 | Contiene `publicitat` | Saltar Recibidos y categorizar como **Promociones** |
-| 3 | De `rusben@elpuig.xeill.net` | Marcar como **importante** |
-| 4 | De `caridadcastillo@elpuig.xeill.net` | Marcar como **importante** |
+| **Gmail** | Enviar, recibir y organizar el correo electrónico con etiquetas, filtros y respuestas automáticas. | Particulares, estudiantes y empresas. |
+| **Google Calendar** | Organizar eventos y citas, invitar a otras personas, poner recordatorios y compartir calendarios. | Estudiantes, profesores y equipos de trabajo. |
+| **Google Maps** | Consultar mapas, calcular rutas y crear mapas propios con paradas (por ejemplo, la ruta de un viaje). | Cualquier persona que viaje o se desplace. |
+| **Google Sheets** | Hojas de cálculo en línea con fórmulas, gráficos y edición en tiempo real entre varias personas. | Estudiantes, empresas y quien necesite hacer cálculos o presupuestos. |
+| **Google Drive** | Guardar archivos en la nube y compartirlos con permisos (ver, comentar o editar). | Particulares, centros educativos y empresas. |
+| **Google Meet** | Hacer videollamadas y reuniones en línea, compartiendo la pantalla. | Equipos de trabajo, profesores y alumnos. |
+
+### 2. Diferencia entre IMAP y POP3
+
+**IMAP** deja los correos en el servidor y los sincroniza: si lees, borras o mueves un correo en el móvil, el cambio también se ve en el ordenador y en la web.
+**POP3** descarga los correos a un solo dispositivo y normalmente los borra del servidor, así que no se sincronizan entre dispositivos.
+IMAP va mejor si usas varios dispositivos. POP3 sirve si solo usas uno o quieres tener los correos guardados en local.
+Puertos seguros: IMAP 993 (SSL) y POP3 995 (SSL).
+
+### 3. Etiqueta "institut" (verde)
+
+![Etiqueta institut](Etiqueta%20institut%20Gmail.png)
+
+De `caridadcastillo@elpuig.xeill.net` | Marcar como **importante** |
 | 5 | De `vmartinez@elpuig.xeill.net` | **Destacar** (estrella) |
 
 ![Filtro 1](Filtro%201%20Puig.png)
@@ -60,6 +180,7 @@ Puertos seguros: IMAP 993 (SSL) y POP3 995 (SSL).
 Mensaje: **"Estoy de Vacaciones"**  Solo se envía a usuarios de elpuig.xeill.net.
 
 ![Respuesta automática](Respuesta%20automatica%20Vacaciones.png)
+![Configuración de la respuesta automática](Configuraci%C3%B3n%20respuesta%20automatica%20vacaciones.png)
 
 ---
 
@@ -69,13 +190,7 @@ Mensaje: **"Estoy de Vacaciones"**  Solo se envía a usuarios de elpuig.xeill.ne
 
 En **Configuración → Reenvío y correo POP/IMAP** aparece el apartado **Acceso IMAP** con todas sus opciones. Ahora Gmail tiene IMAP **siempre activado** y ya no deja desactivarlo, así que el acceso IMAP está activo.
 
-![IMAP en Gmail](IMAP%20Gmail.png)
-
-**Parámetros de cada servicio (Gmail / Google Workspace):**
-
-| Servicio | Servidor | Puerto | Seguridad | ¿Requiere autenticación? |
-|---|---|---|---|---|
-| IMAP (recibir) | `imap.gmail.com` | 993 | SSL/TLS | Sí (correo completo + contraseña o contraseña de aplicación) |
+ (recibir) | `imap.gmail.com` | 993 | SSL/TLS | Sí (correo completo + contraseña o contraseña de aplicación) |
 | POP3 (recibir) | `pop.gmail.com` | 995 | SSL/TLS | Sí |
 | SMTP (enviar) | `smtp.gmail.com` | 465 / 587 | SSL / STARTTLS | Sí |
 
@@ -99,11 +214,7 @@ Con dos sesiones abiertas (la mía, **dmartin**, en mi ordenador y la de **vmart
 ### 4. Original de un mensaje: SPF, DKIM y DMARC
 
 He abierto **"Mostrar original"** del correo *"Moodle de l'Institut Puig Castellar: Compte d'usuari nou"*.
-
-![Original del correo](Original%20correo%20cabeceras.png)
-
-| Comprobación | Resultado | Qué es |
-|---|---|---|
+--|---|
 | **SPF** (Sender Policy Framework) | PASS con la IP 54.240.4.3 | Un registro DNS del dominio que dice **qué servidores (IP) pueden enviar correo** en su nombre. El servidor que recibe el correo comprueba si la IP de quien lo envía está en esa lista. |
 | **DKIM** (DomainKeys Identified Mail) | PASS con el dominio amazonses.com | El servidor que envía **firma el correo con una clave privada**, y quien lo recibe comprueba la firma con la clave pública publicada en el DNS. Así se sabe que el mensaje **no se ha modificado** por el camino. |
 | **DMARC** (Domain-based Message Authentication, Reporting and Conformance) | FAIL | Una política DNS que exige que el dominio del **"De:"** visible **coincida (esté alineado)** con el dominio que ha pasado SPF o DKIM. También dice qué hacer si falla (`none`, `quarantine` o `reject`). |
@@ -117,7 +228,7 @@ He abierto **"Mostrar original"** del correo *"Moodle de l'Institut Puig Castell
 | 1 | La etiqueta "institut" existe | Sale en la columna de la izquierda, de color verde | Correcto |
 | 2 | Filtro 1: un correo que contiene "puig" | Le pone la etiqueta "institut" | Correcto (el correo de Moodle del Institut Puig Castellar tiene la etiqueta) |
 | 3 | vmartinez envía "Prova filtre puig" | Llega con la etiqueta "institut" | Correcto |
-| 4 | Filtro 2: un correo que contiene "publicitat" | No pasa por Recibidos y va a Promociones | Correcto: "Oferta publicidad" de vmartinez (el texto dice "publicitat") no sale en Recibidos y está en Promociones. También lleva "institut" y la  (filtros 1 y 5) |
+Filtro 2: un correo que contiene "publicitat" | No pasa por Recibidos y va a Promociones | Correcto: "Oferta publicidad" de vmartinez (el texto dice "publicitat") no sale en Recibidos y está en Promociones. También lleva "institut" y la  (filtros 1 y 5) |
 | 5 | Filtro 3: un correo de rusben@elpuig.xeill.net | Se marca como importante | Correcto: los 3 correos de rusben tienen el marcador de importancia |
 | 6 | Filtro 4: un correo de caridadcastillo@elpuig.xeill.net | Se marca como importante | Correcto: los 11 correos de la tutora tienen el marcador de importancia |
 | 7 | Filtro 5: un correo de vmartinez@elpuig.xeill.net | Se destaca con una estrella | Correcto |
@@ -160,7 +271,7 @@ El mapa tiene dos capas: **Paradas** (6 puntos) y **Trayectos** (5 líneas, cada
 ### 2. Presupuesto en Google Sheets
 
  **[Enlace a la hoja](https://docs.google.com/spreadsheets/d/1DX9Zfmc3x8qNh0Wra62YNPtVeDOB9kaXfz4WBje3BJk/edit?usp=drive_link)**
- 
+
  **[Carpeta de Drive](https://drive.google.com/drive/folders/1k93L7iVusqR1FFJSyKd43hvzHzU6Qxd-)**
 
 | Categoría | Total |
@@ -176,9 +287,7 @@ Cada fila calcula su total con `=C*D`. Los subtotales se calculan con `SUMIF` / 
 
 #### Explicación de la fórmula `IF` (`SI` en castellano)
 
-```
 =SI(E16<=1500;"Dentro del presupuesto";"T'has passat")
-```
 
 `IF` tiene tres partes, separadas por `;` (en la configuración regional española el separador es el punto y coma, no la coma):
 
@@ -271,7 +380,7 @@ Lista **"Reservas viaje Portugal"** en Google Tasks, con 8 tareas y su fecha lí
 
 ![Calendario compartido](Compartir%20calendario.png)
 
-**Calendario visto desde la cuenta de vmartinez:** le sale CALENDARI_DANIEL_MARTIN_MARRUPE en "Otros calendarios", con todos los eventos del viaje (en catalán, porque tiene Calendar en ese idioma):
+**Calendario visto desde la cuenta de vmartinez:** le sale CALENDARI_DANIEL_MARTIN_MARRUPE en "Otros calendarios", con todos los eventos del viaje (en
 
 ![vmartinez ve mi calendario](vmartinez%20ve%20mi%20calendario.jpg)
 
