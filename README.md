@@ -45,9 +45,9 @@ Puertos seguros: IMAP 993 (SSL) y POP3 995 (SSL).
 |---|---|---|
 | 1 | Contiene `puig` | Aplicar la etiqueta **institut** |
 | 2 | Contiene `publicitat` | Saltar Recibidos y categorizar como **Promociones** |
-| 3 | De `rusben@elpuig.xeill.net` | Marcar como **importante** |
-| 4 | De `caridadcastillo@elpuig.xeill.net` | Marcar como **importante** |
-| 5 | De `vmartinez@elpuig.xeill.net` | **Destacar** (estrella) |
+| 3 | De [rusben@elpuig.xeill.net](https://mail.google.com/mail/?view=cm&to=rusben@elpuig.xeill.net) | Marcar como **importante** |
+| 4 | De [caridadcastillo@elpuig.xeill.net](https://mail.google.com/mail/?view=cm&to=caridadcastillo@elpuig.xeill.net) | Marcar como **importante** |
+| 5 | De [vmartinez@elpuig.xeill.net](https://mail.google.com/mail/?view=cm&to=vmartinez@elpuig.xeill.net) | **Destacar** (estrella) |
 
 ![Filtro 1](Filtro%201%20Puig.png)
 ![Filtro 2](Filtro%202%20Publicitat.png)
