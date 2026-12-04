@@ -267,9 +267,8 @@ Lista **"Reservas viaje Portugal"** en Google Tasks, con 8 tareas y su fecha lí
 | Persona | Permiso |
 |---|---|
 | Daniel Martin Marrupe (yo) | Propietario |
-| Victor Martinez Barbudo (vmartinez@elpuig.xeill.net), compañero | **Ver todos los detalles de los eventos** |
-| Rubén Arroyo (rusben@elpuig.xeill.net), profesor | **Ver todos los detalles de los eventos** |
-
+| Victor Martinez Barbudo ([vmartinez@elpuig.xeill.net](https://mail.google.com/mail/?view=cm&to=vmartinez@elpuig.xeill.net)), compañero | **Ver todos los detalles de los eventos** |
+| Rubén Arroyo ([rusben@elpuig.xeill.net](https://mail.google.com/mail/?view=cm&to=rusben@elpuig.xeill.net)), profesor | **Ver todos los detalles de los eventos** |
 ![Calendario compartido](Compartir%20calendario.png)
 
 **Calendario visto desde la cuenta de vmartinez:** le sale CALENDARI_DANIEL_MARTIN_MARRUPE en "Otros calendarios", con todos los eventos del viaje (en catalán, porque tiene Calendar en ese idioma):
@@ -282,10 +281,10 @@ Lista **"Reservas viaje Portugal"** en Google Tasks, con 8 tareas y su fecha lí
 
 | Recurso | Quién tiene acceso | Permiso | ¿Hace falta? |
 |---|---|---|---|
-| Hoja del presupuesto (carpeta de Drive) | rusben@elpuig.xeill.net | Comentador | Sí, el profesor tiene que verla |
+| Hoja del presupuesto (carpeta de Drive) | [rusben@elpuig.xeill.net](https://mail.google.com/mail/?view=cm&to=rusben@elpuig.xeill.net) | Comentador | Sí, el profesor tiene que verla |
 | Hoja del presupuesto | Acceso general | Restringido | Nadie más puede abrirla |
-| Calendario | vmartinez@elpuig.xeill.net | Ver todos los detalles | Sí, lo pide la práctica |
-| Calendario | rusben@elpuig.xeill.net | Ver todos los detalles | Sí, para que el profesor pueda revisarlo |
+| Calendario | [vmartinez@elpuig.xeill.net](https://mail.google.com/mail/?view=cm&to=vmartinez@elpuig.xeill.net) | Ver todos los detalles | Sí, lo pide la práctica |
+| Calendario | [rusben@elpuig.xeill.net](https://mail.google.com/mail/?view=cm&to=rusben@elpuig.xeill.net) | Ver todos los detalles | Sí, para que el profesor pueda revisarlo |
 | Mapa (cuenta personal) | Cualquiera con el enlace | Solo ver | Es la única forma de que lo abran desde la cuenta del instituto |
 
 He revisado los permisos y no hay ninguno que sobre: nadie tiene permiso de edición excepto yo.
