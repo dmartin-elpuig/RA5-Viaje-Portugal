@@ -2,9 +2,9 @@
 
 **Alumno:** Daniel Martin Marrupe 
 
-**Cuenta:** dmartin@elpuig.xeill.net
+**Cuenta:** [dmartin@elpuig.xeill.net](https://mail.google.com/mail/?view=cm&to=dmartin@elpuig.xeill.net)
 
-**Compañero de pruebas:** vmartinez@elpuig.xeill.net
+**Compañero de pruebas:** [vmartinez@elpuig.xeill.net](https://mail.google.com/mail/?view=cm&to=vmartinez@elpuig.xeill.net)
 
 **Módulo:** 0228 Aplicaciones Web RA5
 
